@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:40:22.421330+00:00",
+  "updated_at": "2026-12-06T07:47:17.608338+00:00",
   "source": "Sai310421/research-line@main",
   "qlib": {
     "version": "0.9.7",
@@ -170,12 +170,12 @@
     }
   },
   "world_monitor": {
-    "updated_at": "2026-12-05T20:40:22.357742+00:00",
+    "updated_at": "2026-12-06T07:47:17.552484+00:00",
     "current_state": "CRISIS",
     "next_state": "CRISIS",
     "eta_hours": 24.0,
-    "horizon_start": "2026-12-06T08:40:22.357742+00:00",
-    "horizon_end": "2026-12-07T08:40:22.357742+00:00",
+    "horizon_start": "2026-12-06T19:47:17.552484+00:00",
+    "horizon_end": "2026-12-07T19:47:17.552484+00:00",
     "confidence": 0.9,
     "reasons": [
       "geopolitics: Watch signal: military (score=1.00)",
@@ -207,7 +207,8 @@
           "High-severity signal: default",
           "High-severity signal: default",
           "High-severity signal: default",
-          "Independent sources=16, confirmed events=3, calibration=1.12"
+          "High-severity signal: default",
+          "Independent sources=15, confirmed events=4, calibration=1.12"
         ]
       },
       "energy": {
@@ -235,8 +236,8 @@
         "reasons": [
           "Watch signal: cyberattack",
           "Watch signal: cyberattack",
-          "Watch signal: ransomware",
           "Watch signal: cyberattack",
+          "Watch signal: ransomware",
           "Watch signal: cyberattack",
           "Independent sources=19, confirmed events=14, calibration=1.00"
         ]
@@ -300,7 +301,7 @@
       "OIL": "Energy/shipping escalation raises upside-tail risk; reversal risk rises if supply disruption is disproved.",
       "EQUITY": "Higher stress generally raises downside/volatility risk; confirmation required."
     },
-    "latest_forecast_id": "50e2a8a4dfc4742e",
+    "latest_forecast_id": "c4efc564e0f1b386",
     "verification": {
       "verified": 95,
       "hit": 81,
@@ -323,23 +324,7 @@
         "Reason 3: shipping: Watch signal: red sea (score=0.75)"
       ]
     },
-    "matured_this_run": [
-      {
-        "forecast_id": "40285da324793508",
-        "verified_at": "2026-12-05T20:40:22.357742+00:00",
-        "observed_state": "CRISIS",
-        "result": "HIT",
-        "timing_error_hours": 0.6452274638888889,
-        "score": 1.0,
-        "explanation": "HIT: predicted CRISIS, observed CRISIS. State-distance=0; timing_error_hours=0.6.",
-        "reason_review": [
-          "Predicted=CRISIS, observed=CRISIS",
-          "Reason 1: geopolitics: High-severity signal: war (score=1.00)",
-          "Reason 2: macro: High-severity signal: default (score=1.00)",
-          "Reason 3: shipping: Watch signal: red sea (score=0.75)"
-        ]
-      }
-    ],
+    "matured_this_run": [],
     "explanation_ja": "現在はCRISIS、次状態はCRISISを想定。ETAは約24.0時間、信頼度は90%。地政学はCRISIS（score=1.00、補正係数=1.12）。主因: Watch signal: military。 マクロはCRISIS（score=1.00、補正係数=1.12）。主因: High-severity signal: default。 海運はCRISIS（score=1.00、補正係数=1.13）。主因: Watch signal: red sea。 予測は反証条件が成立した場合に無効化・再計算します。"
   },
   "nautilus": {
