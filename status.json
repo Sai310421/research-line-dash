@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:21:48.239151+00:00",
+  "updated_at": "2026-12-12T09:44:28.758769+00:00",
   "source": "Sai310421/research-line@main",
   "qlib": {
     "version": "0.9.7",
@@ -170,15 +170,15 @@
     }
   },
   "world_monitor": {
-    "updated_at": "2026-12-11T15:21:48.185873+00:00",
+    "updated_at": "2026-12-12T09:44:28.661371+00:00",
     "current_state": "CRISIS",
     "next_state": "CRISIS",
     "eta_hours": 24.0,
-    "horizon_start": "2026-12-12T03:21:48.185873+00:00",
-    "horizon_end": "2026-12-13T03:21:48.185873+00:00",
+    "horizon_start": "2026-12-12T21:44:28.661371+00:00",
+    "horizon_end": "2026-12-13T21:44:28.661371+00:00",
     "confidence": 0.9,
     "reasons": [
-      "geopolitics: High-severity signal: missile (score=1.00)",
+      "geopolitics: Watch signal: tension (score=1.00)",
       "macro: High-severity signal: default (score=1.00)",
       "shipping: Watch signal: red sea (score=1.00)"
     ],
@@ -192,12 +192,12 @@
         "score": 1.0,
         "state": "CRISIS",
         "reasons": [
-          "High-severity signal: missile",
           "Watch signal: tension",
           "Watch signal: military",
-          "High-severity signal: war",
+          "High-severity signal: missile",
           "Watch signal: military",
-          "Independent sources=19, confirmed events=20, calibration=1.12"
+          "High-severity signal: war",
+          "Independent sources=20, confirmed events=20, calibration=1.12"
         ]
       },
       "macro": {
@@ -211,10 +211,11 @@
         ]
       },
       "energy": {
-        "score": 0.0,
-        "state": "CALM",
+        "score": 0.3825,
+        "state": "WATCH",
         "reasons": [
-          "Independent sources=1, confirmed events=0, calibration=0.85"
+          "Watch signal: opec",
+          "Independent sources=15, confirmed events=1, calibration=0.85"
         ]
       },
       "shipping": {
@@ -236,9 +237,9 @@
           "Watch signal: cyberattack",
           "Watch signal: cyberattack",
           "Watch signal: cyberattack",
-          "Watch signal: cyberattack",
-          "Watch signal: cyberattack",
-          "Independent sources=17, confirmed events=17, calibration=1.00"
+          "Watch signal: ransomware",
+          "Watch signal: ransomware",
+          "Independent sources=16, confirmed events=15, calibration=1.00"
         ]
       },
       "market_stress": {
@@ -300,7 +301,7 @@
       "OIL": "Energy/shipping escalation raises upside-tail risk; reversal risk rises if supply disruption is disproved.",
       "EQUITY": "Higher stress generally raises downside/volatility risk; confirmation required."
     },
-    "latest_forecast_id": "aa81c90adfb2cad4",
+    "latest_forecast_id": "931268c32969dc43",
     "verification": {
       "verified": 105,
       "hit": 89,
@@ -323,39 +324,8 @@
         "Reason 3: shipping: Watch signal: red sea (score=1.00)"
       ]
     },
-    "matured_this_run": [
-      {
-        "forecast_id": "6ef78c76314c2238",
-        "verified_at": "2026-12-11T15:21:48.185873+00:00",
-        "observed_state": "CRISIS",
-        "result": "HIT",
-        "timing_error_hours": 15.69597670611111,
-        "score": 1.0,
-        "explanation": "HIT: predicted CRISIS, observed CRISIS. State-distance=0; timing_error_hours=15.7.",
-        "reason_review": [
-          "Predicted=CRISIS, observed=CRISIS",
-          "Reason 1: geopolitics: Watch signal: military (score=1.00)",
-          "Reason 2: macro: High-severity signal: default (score=1.00)",
-          "Reason 3: shipping: Watch signal: red sea (score=0.88)"
-        ]
-      },
-      {
-        "forecast_id": "98e1c181afe6e491",
-        "verified_at": "2026-12-11T15:21:48.185873+00:00",
-        "observed_state": "CRISIS",
-        "result": "HIT",
-        "timing_error_hours": 0.0500717625,
-        "score": 1.0,
-        "explanation": "HIT: predicted CRISIS, observed CRISIS. State-distance=0; timing_error_hours=0.1.",
-        "reason_review": [
-          "Predicted=CRISIS, observed=CRISIS",
-          "Reason 1: geopolitics: Watch signal: military (score=1.00)",
-          "Reason 2: macro: High-severity signal: default (score=1.00)",
-          "Reason 3: shipping: Watch signal: red sea (score=1.00)"
-        ]
-      }
-    ],
-    "explanation_ja": "現在はCRISIS、次状態はCRISISを想定。ETAは約24.0時間、信頼度は90%。地政学はCRISIS（score=1.00、補正係数=1.12）。主因: High-severity signal: missile。 マクロはCRISIS（score=1.00、補正係数=1.12）。主因: High-severity signal: default。 海運はCRISIS（score=1.00、補正係数=1.13）。主因: Watch signal: red sea。 予測は反証条件が成立した場合に無効化・再計算します。"
+    "matured_this_run": [],
+    "explanation_ja": "現在はCRISIS、次状態はCRISISを想定。ETAは約24.0時間、信頼度は90%。地政学はCRISIS（score=1.00、補正係数=1.12）。主因: Watch signal: tension。 マクロはCRISIS（score=1.00、補正係数=1.12）。主因: High-severity signal: default。 海運はCRISIS（score=1.00、補正係数=1.13）。主因: Watch signal: red sea。 予測は反証条件が成立した場合に無効化・再計算します。"
   },
   "nautilus": {
     "authoritative": true,
