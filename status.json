@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:41:38.019811+00:00",
+  "updated_at": "2026-12-16T21:12:47.529581+00:00",
   "source": "Sai310421/research-line@main",
   "qlib": {
     "version": "0.9.7",
@@ -170,17 +170,17 @@
     }
   },
   "world_monitor": {
-    "updated_at": "2026-12-16T08:41:37.978451+00:00",
+    "updated_at": "2026-12-16T21:12:47.450963+00:00",
     "current_state": "CRISIS",
     "next_state": "CRISIS",
     "eta_hours": 24.0,
-    "horizon_start": "2026-12-16T20:41:37.978451+00:00",
-    "horizon_end": "2026-12-17T20:41:37.978451+00:00",
+    "horizon_start": "2026-12-17T09:12:47.450963+00:00",
+    "horizon_end": "2026-12-18T09:12:47.450963+00:00",
     "confidence": 0.9,
     "reasons": [
-      "geopolitics: Watch signal: military (score=1.00)",
-      "macro: High-severity signal: default (score=1.00)",
-      "shipping: Watch signal: red sea (score=1.00)"
+      "geopolitics: Watch signal: tension (score=1.00)",
+      "shipping: Watch signal: red sea (score=1.00)",
+      "macro: Watch signal: inflation (score=0.97)"
     ],
     "invalidation_conditions": [
       "Top-risk dimension score falls below 0.30 before horizon",
@@ -192,29 +192,30 @@
         "score": 1.0,
         "state": "CRISIS",
         "reasons": [
+          "Watch signal: tension",
           "Watch signal: military",
           "Watch signal: military",
           "Watch signal: tension",
           "Watch signal: military",
-          "High-severity signal: war",
           "Independent sources=20, confirmed events=20, calibration=1.12"
         ]
       },
       "macro": {
-        "score": 1.0,
+        "score": 0.9703125,
         "state": "CRISIS",
         "reasons": [
+          "Watch signal: inflation",
           "High-severity signal: default",
           "High-severity signal: default",
           "High-severity signal: default",
-          "Independent sources=15, confirmed events=3, calibration=1.12"
+          "Independent sources=15, confirmed events=4, calibration=1.12"
         ]
       },
       "energy": {
         "score": 0.0,
         "state": "CALM",
         "reasons": [
-          "Independent sources=15, confirmed events=0, calibration=0.85"
+          "Independent sources=16, confirmed events=0, calibration=0.85"
         ]
       },
       "shipping": {
@@ -225,8 +226,8 @@
           "High-severity signal: blockade",
           "High-severity signal: blockade",
           "High-severity signal: blockade",
-          "High-severity signal: blockade",
-          "Independent sources=16, confirmed events=14, calibration=1.13"
+          "Watch signal: red sea",
+          "Independent sources=17, confirmed events=13, calibration=1.13"
         ]
       },
       "cyber": {
@@ -236,7 +237,7 @@
           "Watch signal: cyberattack",
           "Watch signal: cyberattack",
           "Watch signal: cyberattack",
-          "Watch signal: ransomware",
+          "Watch signal: cyberattack",
           "Watch signal: cyberattack",
           "Independent sources=18, confirmed events=16, calibration=1.00"
         ]
@@ -302,7 +303,7 @@
       "OIL": "Energy/shipping escalation raises upside-tail risk; reversal risk rises if supply disruption is disproved.",
       "EQUITY": "Higher stress generally raises downside/volatility risk; confirmation required."
     },
-    "latest_forecast_id": "aa6d464465c1a829",
+    "latest_forecast_id": "6b6016e3f67e0574",
     "verification": {
       "verified": 110,
       "hit": 94,
@@ -326,7 +327,7 @@
       ]
     },
     "matured_this_run": [],
-    "explanation_ja": "現在はCRISIS、次状態はCRISISを想定。ETAは約24.0時間、信頼度は90%。地政学はCRISIS（score=1.00、補正係数=1.12）。主因: Watch signal: military。 マクロはCRISIS（score=1.00、補正係数=1.12）。主因: High-severity signal: default。 海運はCRISIS（score=1.00、補正係数=1.13）。主因: Watch signal: red sea。 予測は反証条件が成立した場合に無効化・再計算します。"
+    "explanation_ja": "現在はCRISIS、次状態はCRISISを想定。ETAは約24.0時間、信頼度は90%。地政学はCRISIS（score=1.00、補正係数=1.12）。主因: Watch signal: tension。 海運はCRISIS（score=1.00、補正係数=1.13）。主因: Watch signal: red sea。 マクロはCRISIS（score=0.97、補正係数=1.12）。主因: Watch signal: inflation。 予測は反証条件が成立した場合に無効化・再計算します。"
   },
   "nautilus": {
     "authoritative": true,
