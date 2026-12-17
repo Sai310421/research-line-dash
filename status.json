@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:05:13.971392+00:00",
+  "updated_at": "2026-12-17T13:25:47.224144+00:00",
   "source": "Sai310421/research-line@main",
   "qlib": {
     "version": "0.9.7",
@@ -170,17 +170,17 @@
     }
   },
   "world_monitor": {
-    "updated_at": "2026-12-17T06:05:13.902704+00:00",
-    "current_state": "CRISIS",
-    "next_state": "CRISIS",
-    "eta_hours": 24.0,
-    "horizon_start": "2026-12-17T18:05:13.902704+00:00",
-    "horizon_end": "2026-12-18T18:05:13.902704+00:00",
-    "confidence": 0.9,
+    "updated_at": "2026-12-17T13:25:47.177673+00:00",
+    "current_state": "RECOVERY",
+    "next_state": "RECOVERY",
+    "eta_hours": 96.0,
+    "horizon_start": "2026-12-19T13:25:47.177673+00:00",
+    "horizon_end": "2026-12-23T13:25:47.177673+00:00",
+    "confidence": 0.45,
     "reasons": [
-      "geopolitics: Watch signal: military (score=1.00)",
-      "shipping: Watch signal: red sea (score=1.00)",
-      "macro: Watch signal: inflation (score=0.97)"
+      "geopolitics: Independent sources=1, confirmed events=0, calibration=1.12 (score=0.00)",
+      "macro: Independent sources=1, confirmed events=0, calibration=1.13 (score=0.00)",
+      "energy: Independent sources=1, confirmed events=0, calibration=0.85 (score=0.00)"
     ],
     "invalidation_conditions": [
       "Top-risk dimension score falls below 0.30 before horizon",
@@ -189,68 +189,45 @@
     ],
     "dimensions": {
       "geopolitics": {
-        "score": 1.0,
-        "state": "CRISIS",
+        "score": 0.0,
+        "state": "RECOVERY",
         "reasons": [
-          "Watch signal: military",
-          "Watch signal: tension",
-          "Watch signal: military",
-          "Watch signal: military",
-          "High-severity signal: war",
-          "Independent sources=20, confirmed events=20, calibration=1.12"
+          "Independent sources=1, confirmed events=0, calibration=1.12"
         ]
       },
       "macro": {
-        "score": 0.9705103211009175,
-        "state": "CRISIS",
+        "score": 0.0,
+        "state": "RECOVERY",
         "reasons": [
-          "Watch signal: inflation",
-          "High-severity signal: default",
-          "High-severity signal: default",
-          "High-severity signal: default",
-          "Independent sources=16, confirmed events=4, calibration=1.13"
+          "Independent sources=1, confirmed events=0, calibration=1.13"
         ]
       },
       "energy": {
         "score": 0.0,
         "state": "CALM",
         "reasons": [
-          "Independent sources=17, confirmed events=0, calibration=0.85"
+          "Independent sources=1, confirmed events=0, calibration=0.85"
         ]
       },
       "shipping": {
-        "score": 1.0,
-        "state": "CRISIS",
+        "score": 0.0,
+        "state": "RECOVERY",
         "reasons": [
-          "Watch signal: red sea",
-          "High-severity signal: blockade",
-          "High-severity signal: blockade",
-          "High-severity signal: blockade",
-          "High-severity signal: blockade",
-          "Independent sources=16, confirmed events=13, calibration=1.13"
+          "Independent sources=1, confirmed events=0, calibration=1.13"
         ]
       },
       "cyber": {
-        "score": 0.45,
-        "state": "WATCH",
+        "score": 0.0,
+        "state": "CALM",
         "reasons": [
-          "Watch signal: cyberattack",
-          "Watch signal: cyberattack",
-          "Watch signal: cyberattack",
-          "Watch signal: cyberattack",
-          "Watch signal: ransomware",
-          "Independent sources=18, confirmed events=16, calibration=1.00"
+          "Independent sources=1, confirmed events=0, calibration=1.00"
         ]
       },
       "market_stress": {
-        "score": 0.49049999999999994,
-        "state": "WATCH",
+        "score": 0.0,
+        "state": "CALM",
         "reasons": [
-          "Watch signal: credit spread",
-          "Watch signal: selloff",
-          "Watch signal: volatility",
-          "Watch signal: volatility",
-          "Independent sources=16, confirmed events=4, calibration=1.09"
+          "Independent sources=1, confirmed events=0, calibration=1.09"
         ]
       }
     },
@@ -303,7 +280,7 @@
       "OIL": "Energy/shipping escalation raises upside-tail risk; reversal risk rises if supply disruption is disproved.",
       "EQUITY": "Higher stress generally raises downside/volatility risk; confirmation required."
     },
-    "latest_forecast_id": "83beb27a36b12a2f",
+    "latest_forecast_id": "df5fd65eef616f7d",
     "verification": {
       "verified": 111,
       "hit": 95,
@@ -326,24 +303,8 @@
         "Reason 3: shipping: Watch signal: red sea (score=1.00)"
       ]
     },
-    "matured_this_run": [
-      {
-        "forecast_id": "374ac8ef5b66e18e",
-        "verified_at": "2026-12-17T06:05:13.902704+00:00",
-        "observed_state": "CRISIS",
-        "result": "HIT",
-        "timing_error_hours": 3.9508872708333334,
-        "score": 1.0,
-        "explanation": "HIT: predicted CRISIS, observed CRISIS. State-distance=0; timing_error_hours=4.0.",
-        "reason_review": [
-          "Predicted=CRISIS, observed=CRISIS",
-          "Reason 1: geopolitics: Watch signal: tension (score=1.00)",
-          "Reason 2: macro: High-severity signal: default (score=1.00)",
-          "Reason 3: shipping: Watch signal: red sea (score=1.00)"
-        ]
-      }
-    ],
-    "explanation_ja": "現在はCRISIS、次状態はCRISISを想定。ETAは約24.0時間、信頼度は90%。地政学はCRISIS（score=1.00、補正係数=1.12）。主因: Watch signal: military。 海運はCRISIS（score=1.00、補正係数=1.13）。主因: Watch signal: red sea。 マクロはCRISIS（score=0.97、補正係数=1.13）。主因: Watch signal: inflation。 予測は反証条件が成立した場合に無効化・再計算します。"
+    "matured_this_run": [],
+    "explanation_ja": "現在はRECOVERY、次状態はRECOVERYを想定。ETAは約96.0時間、信頼度は45%。地政学はRECOVERY（score=0.00、補正係数=1.12）。主因: Independent sources=1, confirmed events=0, calibration=1.12。 マクロはRECOVERY（score=0.00、補正係数=1.13）。主因: Independent sources=1, confirmed events=0, calibration=1.13。 エネルギーはCALM（score=0.00、補正係数=0.85）。主因: Independent sources=1, confirmed events=0, calibration=0.85。 予測は反証条件が成立した場合に無効化・再計算します。"
   },
   "nautilus": {
     "authoritative": true,
